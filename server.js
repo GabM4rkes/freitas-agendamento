@@ -16,8 +16,8 @@ const SHOP = {
   name: 'Freitas Barber Shop',
   address: 'Av. Brasil, 275 — São Sebastião do Paraíso/MG',
   instagram: 'freitasbarbers',
-  whatsapp: '5535998290450',
-  whatsappDisplay: '(35) 99829-0450',
+  whatsapp: '5535998932223',
+  whatsappDisplay: '(35) 99893-2223',
 };
 
 // Preços de EXEMPLO — ajustar com os valores reais da barbearia.
